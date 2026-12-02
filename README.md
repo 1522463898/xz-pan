@@ -310,4 +310,4 @@ php 网盘自检.php
 
 > 说明：该许可允许学习、修改与非商业分发，但不属于 OSI 定义的开源许可；如需商业使用，请先联系作者获得授权。
 
-Copyright (c) 2026 XZ Studio
+Copyright (c) 2026 XZ·OS
